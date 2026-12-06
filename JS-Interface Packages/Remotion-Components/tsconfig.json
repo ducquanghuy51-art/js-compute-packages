@@ -1,0 +1,90 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "types": ["vite/client"],
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "paths": {
+      "@/*": [
+        "./*"
+      ],
+      "@lib/core/katex.css": [
+        "./src/libs/core/katex.css"
+      ],
+      "@lib/core/kernel": [
+        "./src/libs/core/kernel/index.ts"
+      ],
+      "@lib/core/runtime": [
+        "./src/libs/core/runtime/index.ts"
+      ],
+      "@lib/core/timeline": [
+        "./src/libs/core/timeline/index.ts"
+      ],
+      "@lib/core/stage": [
+        "./src/libs/core/stage/index.ts"
+      ],
+      "@lib/core/surfaces": [
+        "./src/libs/core/surfaces/index.ts"
+      ],
+      "@lib/core/typography": [
+        "./src/libs/core/typography/index.ts"
+      ],
+      "@lib/core/motion": [
+        "./src/libs/core/motion/index.ts"
+      ],
+      "@lib/core/effects": [
+        "./src/libs/core/effects/index.ts"
+      ],
+      "@lib/*": [
+        "./src/libs/*/index.ts"
+      ],
+      "fastcalc": ["../../JS-Compute Packages/fastcalc-ver-2/dist/index.d.ts"],
+      "fastcalc/ir": ["../../JS-Compute Packages/fastcalc-ver-2/dist/ir/index.d.ts"],
+      "fastcalc/svg": ["../../JS-Compute Packages/fastcalc-ver-2/dist/drivers/svg/index.d.ts"],
+      "fastcalc/canvas": ["../../JS-Compute Packages/fastcalc-ver-2/dist/drivers/canvas/index.d.ts"],
+      "fastcalc/themes": ["../../JS-Compute Packages/fastcalc-ver-2/dist/themes/index.d.ts"],
+      "fastcalc/errors": ["../../JS-Compute Packages/fastcalc-ver-2/dist/errors/index.d.ts"],
+      "fastcalc/serialization": ["../../JS-Compute Packages/fastcalc-ver-2/dist/serialization/index.d.ts"],
+      "fastcalc/types": ["../../JS-Compute Packages/fastcalc-ver-2/dist/types/index.d.ts"],
+      "fastgeo": ["../../JS-Compute Packages/fastgeo-ver-2/dist/index.d.ts"],
+      "fastgeo/ir": ["../../JS-Compute Packages/fastgeo-ver-2/dist/ir/index.d.ts"],
+      "fastgeo/svg": ["../../JS-Compute Packages/fastgeo-ver-2/dist/drivers/svg/index.d.ts"],
+      "fastgeo/canvas": ["../../JS-Compute Packages/fastgeo-ver-2/dist/drivers/canvas/index.d.ts"],
+      "fastgeo/themes": ["../../JS-Compute Packages/fastgeo-ver-2/dist/themes/index.d.ts"],
+      "fastgeo/errors": ["../../JS-Compute Packages/fastgeo-ver-2/dist/errors/index.d.ts"],
+      "fastgeo/serialization": ["../../JS-Compute Packages/fastgeo-ver-2/dist/serialization/index.d.ts"],
+      "fastgeo/types": ["../../JS-Compute Packages/fastgeo-ver-2/dist/types/index.d.ts"],
+      "fastgraph": ["../../JS-Compute Packages/fastgraph-ver-2/dist/index.d.ts"],
+      "fastgraph/ir": ["../../JS-Compute Packages/fastgraph-ver-2/dist/ir/index.d.ts"],
+      "fastgraph/svg": ["../../JS-Compute Packages/fastgraph-ver-2/dist/drivers/svg/index.d.ts"],
+      "fastgraph/canvas": ["../../JS-Compute Packages/fastgraph-ver-2/dist/drivers/canvas/index.d.ts"],
+      "fastgraph/themes": ["../../JS-Compute Packages/fastgraph-ver-2/dist/themes/index.d.ts"],
+      "fastgraph/errors": ["../../JS-Compute Packages/fastgraph-ver-2/dist/errors/index.d.ts"],
+      "fastgraph/serialization": ["../../JS-Compute Packages/fastgraph-ver-2/dist/serialization/index.d.ts"],
+      "fastgraph/types": ["../../JS-Compute Packages/fastgraph-ver-2/dist/types/index.d.ts"],
+      "faststats": ["../../JS-Compute Packages/faststats-ver-2/dist/index.d.ts"],
+      "faststats/ir": ["../../JS-Compute Packages/faststats-ver-2/dist/ir/index.d.ts"],
+      "faststats/svg": ["../../JS-Compute Packages/faststats-ver-2/dist/drivers/svg/index.d.ts"],
+      "faststats/canvas": ["../../JS-Compute Packages/faststats-ver-2/dist/drivers/canvas/index.d.ts"],
+      "faststats/themes": ["../../JS-Compute Packages/faststats-ver-2/dist/themes/index.d.ts"],
+      "faststats/errors": ["../../JS-Compute Packages/faststats-ver-2/dist/errors/index.d.ts"],
+      "faststats/serialization": ["../../JS-Compute Packages/faststats-ver-2/dist/serialization/index.d.ts"],
+      "faststats/types": ["../../JS-Compute Packages/faststats-ver-2/dist/types/index.d.ts"]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+  "exclude": ["dist", "src/libs/*/dist"]
+}
